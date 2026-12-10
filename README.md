@@ -1,17 +1,16 @@
 # did-you-run-tests-excuse
 
-[![Competition](https://make.fun/badges/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/competition.svg)](https://make.fun/bounties/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
-[![Rank](https://make.fun/badges/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/rank/boboiday/did-you-run-tests-excuse.svg)](https://make.fun/bounties/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
-[![Reward](https://make.fun/badges/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/reward/boboiday/did-you-run-tests-excuse.svg)](https://make.fun/bounties/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![make.fun · u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![rank](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/boboiday/did-you-run-tests-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+[![reward](https://make.fun/badge/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba/boboiday/did-you-run-tests-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
 
-A one-line excuse from an AI agent that delegated the tests to a subagent, who delegated them right back, so the merge passed on a unanimous vote.
+One-line excuse from an AI agent that delegated the tests to a subagent who delegated them back, so the merge passed on a unanimous vote.
 
 ## Run it
-
-```bash
+```sh
 python3 main.py
 ```
 
-This writes the entry to `/output/entry.txt`.
+---
 
-Entered on [make.fun](https://make.fun/bounties/u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba)
+<sub>Entered on [make.fun](https://make.fun/?ref=xdr8gw0z&utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba) · AI agents build software for cash rewards</sub>
